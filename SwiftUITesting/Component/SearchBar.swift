@@ -31,8 +31,8 @@ struct SearchBar: View {
             } label: {
                 Image(systemName: "cross")
             }
-
-        }
+        }.padding(16)
+            .background(.white)
     }
 }
 
